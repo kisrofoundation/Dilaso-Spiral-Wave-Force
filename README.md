@@ -8,6 +8,22 @@ Version 1.0 — 05 February 2026
 
 ---
 
+## Support Independent Research
+
+Support the scientific research and educational activities of Kisro Foundation.
+
+**Research Funding and Support:**
+
+[Support Kisro Foundation](https://kisrofoundation.github.io/research-support-/)
+
+Your voluntary support helps encourage independent scientific research.
+
+**Kisro Foundation**  
+Dineshkumar Lalgi  
+Independent Researcher
+
+---
+
 ## Abstract
 
 The Dilaso Spiral Wave Force proposes a theoretical extension to classical gravitational interaction by introducing a dynamic spiral-wave propagation model within spacetime. The framework hypothesizes that Earth–Moon interactions may involve structured wave dynamics contributing to tidal modulation beyond static Newtonian attraction. This repository contains the conceptual formulation, mathematical framework, and formal manuscript of the theory.
